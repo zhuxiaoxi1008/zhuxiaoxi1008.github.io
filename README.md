@@ -10,6 +10,7 @@
 - [supabase](https://supabase.com/)
 - [个人主页](https://devstart-worker.devstartzxx.workers.dev/)
 - [智普](https://chatglm.cn/)
+- [sa-token](https://sa-token.com/readme.html)
 
 # 英语学习外刊网站清单
 ## 🌱 入门级（中等偏易）
