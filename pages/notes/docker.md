@@ -1,50 +1,28 @@
 
-# docker 加速器配置
-```
+# docker desktop engine 配置加速器
+``` json
 {
-    "registry-mirrors": [
-        "https://docker.1ms.run"
-    ]
+  "builder": {
+    "gc": {
+      "defaultKeepStorage": "20GB",
+      "enabled": true
+    }
+  },
+  "experimental": false,
+  "features": {
+    "buildkit": true
+  },
+  "registry-mirrors": [
+    "https://docker.m.daocloud.io",
+    "https://docker.1panel.live",
+    "https://docker.xuanyuan.me"
+  ]
 }
 ```
 
-docker search docker.1ms.run/nginx    ### 搜索镜像前要加一个前缀
-https://www.mliev.com/docs/1ms.run/config-mirror/Windows/Mac  ### 1ms.run 镜像加速
 
 # Docker 安装
-国内地址 https://docker.aityp.com/s/docker.io
 
-
-
-
-```
-https://www.jb51.net/server/326814ypd.htm
-VM 配置网络NET 模式
-
-https://mirrors.aliyun.com/docker-ce/linux/centos/
-
-https://developer.aliyun.com/article/1639724?spm=a2c6h.14164896.0.0.618547c5uGDss3&scm=20140722.S_community@@%E6%96%87%E7%AB%A0@@1639724._.ID_1639724-RL_%E5%AE%89%E8%A3%85docker-LOC_search~UND~community~UND~item-OR_ser-V_4-P0_1
-
-http://mirrors.aliyun.com/repo/Centos-7.repo
-https://mirrors.aliyun.com/docker-ce/linux/centos/docker-ce.repo
-
-
-{
-    "registry-mirrors": [
-        "http://hub-mirror.c.163.com",
-        "https://mirrors.tuna.tsinghua.edu.cn",
-        "http://mirrors.sohu.com",
-        "https://ustc-edu-cn.mirror.aliyuncs.com",
-        "https://ccr.ccs.tencentyun.com",
-        "https://docker.m.daocloud.io",
-        "https://docker.awsl9527.cn"
-    ]
-}
-
-在Search是使用命令：docker search register.liberx.info/[imageName]
-而不是直接docker search [imageName]
-
-工具
 
 dig @114.114.114.114 registry-1.docker.io
 
