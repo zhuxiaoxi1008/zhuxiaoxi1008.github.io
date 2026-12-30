@@ -40,7 +40,7 @@
 
 ### 广播 / 多语
 - [VOA](https://www.voanews.com/)
-- [RFI 法广](https://www.rfi.fr/cn/)
+- [RFI 法广](https://www.rfi.fr/en/)
 - [RFA 自由亚洲](https://www.rfa.org/)
 
 ### 调查 / 数据 / 研究
